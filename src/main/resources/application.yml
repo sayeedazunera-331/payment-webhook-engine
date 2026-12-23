@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: payment-engine
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=payment_engine;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: YourStrong@Password123
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: payment-webhook-group
+      auto-offset-reset: earliest
