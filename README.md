@@ -1,4 +1,6 @@
-﻿# High-Concurrency Payment & Webhook Engine
+﻿[![Java 21 Maven CI](https://github.com)](https://github.com)
+
+# High-Concurrency Payment & Webhook Engine
 
 A production-grade payment processing and asynchronous webhook microservice built with **Java 21**, **Spring Boot**, **Azure SQL / SQL Server**, **Redis**, and **Apache Kafka**. Designed to guarantee zero duplicate charges under network retries and resilient webhook ingestion under downstream database pressure.
 
@@ -85,3 +87,4 @@ Count Name
     1 201, false
    49 200, true
 ```
+
